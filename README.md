@@ -9,7 +9,7 @@
   <br />
 
 <div align="center">
-  <img src="mascot.png" width="120" height="120" />
+  <img src="readme-assets/readme-logo.png" width="120" height="120" />
   <br />
   <br />
 
@@ -53,7 +53,11 @@ The app has two sides. Admins manage products and view customers and orders, whi
 
 ## <a id="tech"></a> 🛠️ Tech
 
-`C#` · `.NET Framework` · `Windows Forms` · `MySQL` · `MySql.Data`
+- `C#`: application language
+- `.NET Framework`: runtime
+- `Windows Forms`: desktop interface
+- `MySQL`: stock and user data storage
+- `MySql.Data`: database connection
 
 ## <a id="setup"></a> 🚀 Setup
 
@@ -89,17 +93,17 @@ The app has two sides. Admins manage products and view customers and orders, whi
 
 ## <a id="gallery"></a> 🖼️ Gallery
 
-<img src="md/20260403140402918.jpg" width="100%" />
+<img src="readme-assets/gallery/01.jpg" width="100%" />
 
-<img src="md/20260403140402978.jpg" width="100%" />
+<img src="readme-assets/gallery/02.jpg" width="100%" />
 
-<img src="md/20260403140403038.jpg" width="100%" />
+<img src="readme-assets/gallery/03.jpg" width="100%" />
 
-<img src="md/20260403140403103.jpg" width="100%" />
+<img src="readme-assets/gallery/04.jpg" width="100%" />
 
-<img src="md/20260403140403171.jpg" width="100%" />
+<img src="readme-assets/gallery/05.jpg" width="100%" />
 
-<img src="md/20260403140403237.jpg" width="100%" />
+<img src="readme-assets/gallery/06.jpg" width="100%" />
 
 ## <a id="license"></a> 📄 License
 
@@ -108,5 +112,5 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 #
 
 <p align="center">
-  <sub>❤️ Developed by "Mustafa TAŞAL" (kintaro)</sub>
+  <sub>❤️ Mustafa TAŞAL (kintaro)</sub>
 </p>

@@ -9,7 +9,7 @@
   <br />
 
 <div align="center">
-  <img src="mascot.png" width="120" height="120" />
+  <img src="readme-assets/readme-logo.png" width="120" height="120" />
   <br />
   <br />
 
@@ -53,7 +53,11 @@ Uygulamanın iki tarafı vardır. Yetkililer ürünleri yönetir, müşterileri 
 
 ## <a id="tech"></a> 🛠️ Teknolojiler
 
-`C#` · `.NET Framework` · `Windows Forms` · `MySQL` · `MySql.Data`
+- `C#`: uygulama dili
+- `.NET Framework`: çalışma ortamı
+- `Windows Forms`: masaüstü arayüzü
+- `MySQL`: stok ve kullanıcı verilerinin depolanması
+- `MySql.Data`: veritabanı bağlantısı
 
 ## <a id="setup"></a> 🚀 Kurulum
 
@@ -89,17 +93,17 @@ Uygulamanın iki tarafı vardır. Yetkililer ürünleri yönetir, müşterileri 
 
 ## <a id="gallery"></a> 🖼️ Galeri
 
-<img src="md/20260403140402918.jpg" width="100%" />
+<img src="readme-assets/gallery/01.jpg" width="100%" />
 
-<img src="md/20260403140402978.jpg" width="100%" />
+<img src="readme-assets/gallery/02.jpg" width="100%" />
 
-<img src="md/20260403140403038.jpg" width="100%" />
+<img src="readme-assets/gallery/03.jpg" width="100%" />
 
-<img src="md/20260403140403103.jpg" width="100%" />
+<img src="readme-assets/gallery/04.jpg" width="100%" />
 
-<img src="md/20260403140403171.jpg" width="100%" />
+<img src="readme-assets/gallery/05.jpg" width="100%" />
 
-<img src="md/20260403140403237.jpg" width="100%" />
+<img src="readme-assets/gallery/06.jpg" width="100%" />
 
 ## <a id="license"></a> 📄 Lisans
 
@@ -108,5 +112,5 @@ Bu proje MIT Lisansı altında lisanslanmıştır. Detaylar için [LICENSE](LICE
 #
 
 <p align="center">
-  <sub>❤️ Developed by "Mustafa TAŞAL" (kintaro)</sub>
+  <sub>❤️ Mustafa TAŞAL (kintaro)</sub>
 </p>
